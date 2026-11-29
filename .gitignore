@@ -28,3 +28,18 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### IntelliJ Project Files ###
+.idea/
+*.iml
+
+### Java Build Files ###
+*.class
+target/
+build/
+.gradle/
+
+### Environment & System Files ###
+.env
+.env.*
+Thumbs.db
