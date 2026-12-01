@@ -1,0 +1,24 @@
+{
+  "name": "java",
+  "version": "1.0.0",
+  "description": "<p>\r   <img src=\"https://skillicons.dev/icons?i=java,idea,git,github\" />\r </p>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jojomoustak/java.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jojomoustak/java/issues"
+  },
+  "homepage": "https://github.com/jojomoustak/java#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
